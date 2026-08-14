@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  First-viewport artwork: the Astral Express running the star rail into a warp gate.
+  Authored here rather than sourced — this build ships no photography. The seven path
+  emblems ride the rail as waypoint nodes, and the gate is where a warp resolves.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img"
+     aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">The Astral Express approaching a warp gate</title>
+  <desc id="heroDesc">A luminous rail curves through deep space toward a glowing ring-shaped
+    warp gate, with seven coloured path emblems set along the track as waypoints.</desc>
+
+  <defs>
+    <radialGradient id="hg-space" cx="62%" cy="34%" r="78%">
+      <stop offset="0%"   stop-color="#1b2559"/>
+      <stop offset="55%"  stop-color="#0a0e2a"/>
+      <stop offset="100%" stop-color="#05061a"/>
+    </radialGradient>
+    <radialGradient id="hg-gate" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"   stop-color="#22e0ff" stop-opacity=".95"/>
+      <stop offset="45%"  stop-color="#3b9dff" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#a97bff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hg-rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#22e0ff" stop-opacity="0"/>
+      <stop offset="30%"  stop-color="#22e0ff" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#ff5fc8" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="hg-train" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#eef3ff"/>
+      <stop offset="60%"  stop-color="#7ceeff"/>
+      <stop offset="100%" stop-color="#3b9dff"/>
+    </linearGradient>
+    <filter id="hg-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="hg-soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="460" fill="url(#hg-space)"/>
+
+  <!-- starfield -->
+  <g fill="#eef3ff">
+    <circle cx="52"  cy="58"  r="1.6" opacity=".9"/>
+    <circle cx="140" cy="120" r="1.1" opacity=".6"/>
+    <circle cx="96"  cy="228" r="1.4" opacity=".75"/>
+    <circle cx="212" cy="66"  r="1"   opacity=".55"/>
+    <circle cx="286" cy="176" r="1.3" opacity=".7"/>
+    <circle cx="392" cy="52"  r="1.1" opacity=".6"/>
+    <circle cx="470" cy="132" r="1.5" opacity=".85"/>
+    <circle cx="612" cy="72"  r="1.2" opacity=".65"/>
+    <circle cx="668" cy="198" r="1.6" opacity=".9"/>
+    <circle cx="58"  cy="352" r="1.2" opacity=".6"/>
+    <circle cx="188" cy="404" r="1.5" opacity=".8"/>
+    <circle cx="330" cy="368" r="1"   opacity=".5"/>
+    <circle cx="536" cy="392" r="1.4" opacity=".75"/>
+    <circle cx="648" cy="336" r="1.1" opacity=".6"/>
+  </g>
+
+  <!-- warp gate -->
+  <g transform="translate(552 196)">
+    <circle r="92" fill="url(#hg-gate)" opacity=".85"/>
+    <circle r="66" fill="none" stroke="#22e0ff" stroke-width="2.5" opacity=".95" filter="url(#hg-glow)"/>
+    <circle r="78" fill="none" stroke="#a97bff" stroke-width="1.4" opacity=".7"/>
+    <circle r="52" fill="none" stroke="#ff5fc8" stroke-width="1.2" opacity=".55"/>
+    <!-- gate ticks -->
+    <g stroke="#7ceeff" stroke-width="2.4" stroke-linecap="round" opacity=".9">
+      <path d="M0-66v-13"/><path d="M0 66v13"/><path d="M-66 0h-13"/><path d="M66 0h13"/>
+      <path d="M-47-47l-9-9"/><path d="M47 47l9 9"/><path d="M47-47l9-9"/><path d="M-47 47l-9 9"/>
+    </g>
+  </g>
+
+  <!-- the rail: a long curve running from the lower left into the gate -->
+  <path d="M-20 392 C 150 372, 300 320, 552 200"
+        fill="none" stroke="url(#hg-rail)" stroke-width="3.5" filter="url(#hg-glow)"/>
+  <path d="M-20 410 C 150 392, 306 338, 552 210"
+        fill="none" stroke="#3b9dff" stroke-width="1.4" opacity=".5"/>
+
+  <!-- sleepers along the rail -->
+  <g stroke="#4d6bd8" stroke-width="2" stroke-linecap="round" opacity=".55">
+    <path d="M44 386l-3 17"/>   <path d="M132 372l-3 17"/>
+    <path d="M220 354l-3 16"/>  <path d="M308 330l-3 15"/>
+    <path d="M396 300l-3 14"/>  <path d="M470 268l-3 13"/>
+  </g>
+
+  <!-- seven path emblems as waypoint nodes along the track -->
+  <g filter="url(#hg-glow)">
+    <circle cx="60"  cy="372" r="6"   fill="#ff4d5e"/>
+    <circle cx="148" cy="356" r="5.4" fill="#2ff5a8"/>
+    <circle cx="236" cy="338" r="5.4" fill="#3b9dff"/>
+    <circle cx="324" cy="314" r="5.4" fill="#ffc53d"/>
+    <circle cx="412" cy="284" r="5.4" fill="#21e6c1"/>
+    <circle cx="486" cy="252" r="5.4" fill="#ff5fc8"/>
+    <circle cx="540" cy="226" r="6"   fill="#a97bff"/>
+  </g>
+
+  <!-- the Express -->
+  <g transform="translate(228 300) rotate(-11)">
+    <ellipse cx="0" cy="6" rx="120" ry="16" fill="#22e0ff" opacity=".18" filter="url(#hg-soft)"/>
+    <!-- body -->
+    <path d="M-104-16h150l30 16-30 16h-150z" fill="url(#hg-train)"/>
+    <path d="M-104-16h150l30 16-30 16h-150z" fill="none" stroke="#0a0e2a" stroke-width="2"/>
+    <!-- windows -->
+    <g fill="#0a0e2a" opacity=".82">
+      <rect x="-92" y="-8" width="18" height="12" rx="2.5"/>
+      <rect x="-66" y="-8" width="18" height="12" rx="2.5"/>
+      <rect x="-40" y="-8" width="18" height="12" rx="2.5"/>
+      <rect x="-14" y="-8" width="18" height="12" rx="2.5"/>
+      <rect x="12"  y="-8" width="18" height="12" rx="2.5"/>
+    </g>
+    <!-- nose lamp -->
+    <circle cx="66" cy="0" r="4.5" fill="#ffe08a"/>
+    <!-- trailing warp streaks -->
+    <g stroke="#7ceeff" stroke-linecap="round" opacity=".8">
+      <path d="M-116-8h-46" stroke-width="2.6"/>
+      <path d="M-116 0h-72"  stroke-width="2"/>
+      <path d="M-116 8h-54"  stroke-width="1.6"/>
+    </g>
+  </g>
+</svg>
